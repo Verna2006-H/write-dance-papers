@@ -1,6 +1,19 @@
 # write-dance-papers · 舞蹈期刊论文写作与审稿
 
-**面向舞蹈人文社会科学研究的中文写作 Skill**，适用于 Codex 和 Google Antigravity。
+**面向舞蹈人文社会科学研究的中文写作 Skill**
+
+- **豆包、DeepSeek 普通对话**　[下载单文件 TXT](https://github.com/Verna2006-H/write-dance-papers/raw/refs/heads/main/chat/write-dance-papers.txt) · [在线查看与复制](chat/write-dance-papers.txt)
+- **DeepSeek Harness（DSH）、Codex、Google Antigravity**　[下载完整 ZIP](https://github.com/Verna2006-H/write-dance-papers/archive/refs/heads/main.zip) · [安装方法](#安装)
+
+## 豆包与 DeepSeek 对话用法
+
+将 TXT 上传到对话中，再发一条消息说明任务。也可以打开文件，复制「通用指令」和所需章节，接着粘贴自己的材料。比如审读提纲时可以这样说。
+
+> 请按附件的通用指令和第 06、07 节审读以下提纲。只指出重复论证和缺少舞例支撑的地方，保留原题，不改写正文。
+
+对话版包含 13 节写作与审稿指南、案例和可复制的提示词。新对话中如看不到附件，请重新上传。文献清单可以在对话中生成，上传 TXT 不会自动连接本机 Zotero 或运行 Excel 脚本。
+
+## 适用范围
 
 你可以带着一个选题、一段舞蹈录像、一份访谈记录或一篇待返修的稿件开始。它会围绕你要解决的问题，协助查找文献、辨析材料、拟定题目与提纲、撰写和修改正文，也可以只审读其中一段。
 
@@ -56,6 +69,7 @@ git clone https://github.com/Verna2006-H/write-dance-papers.git "$HOME/.agents/s
 
 重新打开应用或新建会话。
 
+- [DeepSeek Harness（DSH）](https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/skill/skill-filesystem/README.md) 默认识别上述目录，也可单独放到 `~/.dsh/skills/write-dance-papers/`。只安装一份。新建对话后可说“请使用 write-dance-papers 审读我的舞蹈论文提纲”。
 - [Codex](https://developers.openai.com/codex/skills/) 中输入 `$write-dance-papers`，接着写本次任务。
 - [Google Antigravity](https://antigravity.google/docs/skills/) 中可以明确说“使用 write-dance-papers 技能”。遇到同名冲突时，检查 `~/.gemini/config/skills/` 中优先加载的副本。
 
